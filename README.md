@@ -1,6 +1,4 @@
-# Jan Manthei
-
-Some things I've been building.
+## Some things I've been building recently:
 
 ### Daily games for language learning
 
